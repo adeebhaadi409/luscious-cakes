@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact | Luscious Cakes</title>
+<meta name="description" content="Contact Luscious Cakes home bakery with questions, custom cake enquiries or feedback.">
+<meta name="theme-color" content="#6B8F71">
+<link rel="icon" href="assets/logo-mark.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;1,9..144,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="contact">
+<main id="main">
+<div class="page-head wrap"><p class="eyebrow">Get in touch</p><h1>Say hello</h1><p class="lead">Questions, custom ideas or feedback? We'd love to hear from you.</p></div>
+<section style="padding-top:2rem">
+  <div class="wrap">
+    <div class="contact-cards" id="cc"></div>
+    <div class="form-layout">
+      <div>
+        <form class="form-card" id="contactForm" novalidate>
+          <fieldset>
+          <legend>Send us a message</legend>
+          <div class="grid2">
+            <div class="field"><label for="cname">Name <span class="req">*</span></label><input id="cname" name="name" required autocomplete="name"></div>
+            <div class="field"><label for="cemail">Email or phone <span class="req">*</span></label><input id="cemail" name="email" required></div>
+          </div>
+          <div class="field"><label for="topic">Topic <span class="req">*</span></label><select id="topic" name="topic" required><option>Custom cake enquiry</option><option>Bulk / event order</option><option>Dietary question</option><option>Feedback</option><option>Other</option></select></div>
+          <div class="field"><label for="message">Message <span class="req">*</span></label><textarea id="message" name="message" required minlength="10"></textarea></div>
+          </fieldset>
+          <button class="btn btn-primary" type="submit">Send Message</button>
+        </form>
+        <div class="form-card done-card" id="contactDone" hidden aria-live="polite">
+          <div class="checkmark">✓</div><h2>Message ready!</h2><p style="margin:.6rem auto 0">Send it to us using one of the options below.</p><pre></pre>
+          <div class="cta-row"><a class="btn btn-primary send-wa" href="#" target="_blank" rel="noopener" hidden>Send on WhatsApp</a><a class="btn btn-primary send-mail" href="#">Send by Email</a><button class="btn btn-ghost copy" type="button">Copy text</button></div>
+          <p style="margin:1.2rem auto 0"><button class="btn btn-ghost again" type="button">← Edit message</button></p>
+        </div>
+      </div>
+      <aside class="side-card"><h3>Opening hours</h3><ul id="hrs"></ul><p class="hint" style="margin-top:1rem">Want a cake? Use the <a href="book.html">booking form</a> for the fastest reply.</p></aside>
+    </div>
+  </div>
+</section>
+</main>
+<script src="js/config.js"></script>
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+<script>
+(function(){
+  var B=window.BAKERY;
+  document.getElementById("cc").innerHTML=
+   '<a href="tel:'+B.phone.replace(/[^+\d]/g,"")+'"><b>📞 Call</b><span>'+B.phone+'</span></a>'+
+   '<a href="mailto:'+B.email+'"><b>✉️ Email</b><span>'+B.email+'</span></a>'+
+   '<a href="'+B.instagram+'" target="_blank" rel="noopener"><b>📸 Instagram</b><span>See our latest bakes</span></a>'+
+   '<div><b>📍 Find us</b><span>'+B.address+'</span></div>';
+  document.getElementById("hrs").innerHTML=B.hours.map(function(h){return "<li><span>"+h[0]+"</span>"+h[1]+"</li>"}).join("");
+})();
+</script>
+</body>
+</html>

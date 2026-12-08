@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Book an Order | Luscious Cakes</title>
+<meta name="description" content="Book your custom cake or bakery order with Luscious Cakes. Choose items, pick a date and send your request in minutes.">
+<meta name="theme-color" content="#6B8F71">
+<link rel="icon" href="assets/logo-mark.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;1,9..144,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="book">
+<main id="main">
+<div class="page-head wrap"><p class="eyebrow">Place an order</p><h1>Book Your Bake</h1><p class="lead">Fill in the details below. We'll confirm availability and the final price with you directly.</p></div>
+<section style="padding-top:2rem">
+  <div class="wrap form-layout">
+    <div>
+      <form class="form-card" id="bookForm" novalidate>
+        <fieldset>
+          <legend>1. Your order</legend>
+          <div class="order-list" id="orderList" aria-live="polite"></div>
+          <p class="total" id="total"></p>
+          <div class="field" style="margin-top:1rem"><label for="occasion">Occasion <span class="req">*</span></label>
+            <select id="occasion" name="occasion" required><option value="">Choose one…</option><option>Birthday</option><option>Anniversary</option><option>Wedding / Engagement</option><option>Festival / Gifting</option><option>Everyday treat</option><option>Corporate / Event</option><option>Other</option></select></div>
+          <div class="field"><label for="size">Servings or size</label><input id="size" name="size" placeholder="e.g. 1 kg cake, serves 10"></div>
+          <div class="field"><label for="notes">Custom requests / message on cake</label><textarea id="notes" name="notes" placeholder="Flavour, theme, colours, text on the cake…"></textarea></div>
+          <div class="field"><label for="diet">Dietary needs or allergies</label><input id="diet" name="diet" placeholder="e.g. eggless, nut allergy, lower sugar"></div>
+        </fieldset>
+        <fieldset>
+          <legend>2. When &amp; how</legend>
+          <div class="grid2">
+            <div class="field"><label for="date">Date needed <span class="req">*</span></label><input type="date" id="date" name="date" required><span class="hint" id="leadnote"></span></div>
+            <div class="field"><label for="slot">Time slot <span class="req">*</span></label><select id="slot" name="slot" required><option>Morning (9am–12pm)</option><option>Afternoon (12pm–4pm)</option><option>Evening (4pm–7pm)</option></select></div>
+          </div>
+          <div class="field"><label for="method">Pickup or delivery <span class="req">*</span></label><select id="method" name="method" required><option>Pickup</option><option>Delivery</option></select></div>
+          <div class="field" id="addrField" hidden><label for="address">Delivery address <span class="req">*</span></label><textarea id="address" name="address" style="min-height:80px"></textarea></div>
+        </fieldset>
+        <fieldset>
+          <legend>3. Your details</legend>
+          <div class="grid2">
+            <div class="field"><label for="name">Name <span class="req">*</span></label><input id="name" name="name" required autocomplete="name"></div>
+            <div class="field"><label for="phone">Phone / WhatsApp <span class="req">*</span></label><input id="phone" name="phone" type="tel" required pattern="[0-9+\s\-]{7,15}" autocomplete="tel" placeholder="+91 98765 43210"></div>
+          </div>
+          <div class="field"><label for="email">Email (optional)</label><input id="email" name="email" type="email" autocomplete="email"></div>
+        </fieldset>
+        <button class="btn btn-primary" type="submit" style="width:100%">Send Order Request</button>
+        <p class="hint" style="margin-top:.8rem">This is a request, not a final booking. We'll confirm with you before anything is baked.</p>
+      </form>
+      <div class="form-card done-card" id="bookDone" hidden aria-live="polite">
+        <div class="checkmark">✓</div><h2>Almost done!</h2>
+        <p style="margin:.6rem auto 0">Your order summary is ready. Send it to us so we can confirm.</p>
+        <pre></pre>
+        <div class="cta-row"><a class="btn btn-primary send-wa" href="#" target="_blank" rel="noopener" hidden>Send on WhatsApp</a><a class="btn btn-primary send-mail" href="#">Send by Email</a><button class="btn btn-ghost copy" type="button">Copy text</button></div>
+        <p style="margin:1.2rem auto 0"><button class="btn btn-ghost again" type="button">← Edit my order</button></p>
+      </div>
+    </div>
+    <aside class="side-card">
+      <h3>Good to know</h3>
+      <ul>
+        <li>🕒 Order 2+ days ahead</li><li>💬 We reply within a day</li><li>💰 Final price confirmed after your request</li><li>🌱 Eggless &amp; vegan options</li><li>⚠️ Allergies? Tell us in the form</li>
+      </ul>
+      <p class="hint" style="margin-top:1rem">Prefer to talk? <a href="contact.html">Contact us</a>.</p>
+    </aside>
+  </div>
+</section>
+</main>
+<script src="js/config.js"></script>
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
