@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Luscious Cakes logo mark">
+  <circle cx="60" cy="60" r="58" fill="#FBF3E8"/>
+  <circle cx="60" cy="60" r="54" fill="none" stroke="#6B8F71" stroke-width="2.5"/>
+  <!-- cake plate -->
+  <ellipse cx="60" cy="90" rx="34" ry="5" fill="#E9D5BE"/>
+  <!-- bottom tier -->
+  <path d="M30 88 V66 a4 4 0 0 1 4-4 h52 a4 4 0 0 1 4 4 V88 Z" fill="#E8A5A5"/>
+  <path d="M30 70 q7 8 15 0 q7 8 15 0 q7 8 15 0 q7 8 15 0 V66 a4 4 0 0 0 -4-4 H34 a4 4 0 0 0 -4 4Z" fill="#FFFFFF"/>
+  <!-- top tier -->
+  <path d="M40 62 V47 a4 4 0 0 1 4-4 h32 a4 4 0 0 1 4 4 V62 Z" fill="#8B5A3C"/>
+  <path d="M40 50 q5 7 10 0 q5 7 10 0 q5 7 10 0 q5 7 10 0 V47 a4 4 0 0 0 -4-4 H44 a4 4 0 0 0 -4 4Z" fill="#FFFFFF"/>
+  <!-- leaf sprig topper -->
+  <path d="M60 43 V30" stroke="#4E7355" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M60 36 C50 36 46 28 47 22 C56 22 61 28 60 36Z" fill="#6B8F71"/>
+  <path d="M60 32 C70 32 74 24 73 18 C64 18 59 24 60 32Z" fill="#8FB097"/>
+  <circle cx="60" cy="42" r="3" fill="#C0392B"/>
+</svg>
